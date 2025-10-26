@@ -1,0 +1,58 @@
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.eep
+*.lss
+*.map
+*.sym
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# IDE specific
+.vscode/settings.json
+.idea/
+*.sublime-*
+
+# Workspace file (personal configuration)
+*.code-workspace
+
+# clangd cache
+.cache/
+.clangd/
